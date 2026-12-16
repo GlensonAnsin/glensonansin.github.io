@@ -1,207 +1,111 @@
-import ghostAvatar from "../assets/images/ghost-avatar.png";
-import formalPic from "../assets/images/formal-pic.jpg";
-import ghostlyGamersImg from "../assets/images/ghostly-gamers.png";
-import autoAiderImg from "../assets/images/auto-aider.png";
-import ustpGPACalculatorImg from "../assets/images/ustp-gpa-calculator.png";
-import luminaImg from "../assets/images/lumina.png";
-import yureime from "../assets/images/yureime.png";
+import photo from "../assets/images/formal-pic.jpg";
+import ghostlyGamers from "../assets/images/ghostly-gamers.webp";
+import autoAider from "../assets/images/auto-aider.webp";
+import gpaCalculator from "../assets/images/ustp-gpa-calculator.webp";
+import lumina from "../assets/images/lumina.webp";
+import yureime from "../assets/images/yureime.webp";
 
-export const personalInfo = {
+export const profile = {
   name: "Glenson Montellano Ansin",
-  photo: { light: formalPic, dark: ghostAvatar },
-  university: "University of Science and Technology of Southern Philippines",
+  shortName: "Glenson Ansin",
+  role: "Full-Stack Developer",
+  photo,
   location: "Cagayan de Oro, Philippines",
-  about: {
-    paragraph1:
-      "I am a Full-Stack Developer specializing in building scalable web and mobile applications. For me, coding is more than just writing code, it's about turning abstract ideas into tangible, user-friendly realities. I also do automation with Python to streamline complex workflows like sales reporting and web scraping. I am constantly refining my coding practices, ensuring that the applications I build are robust, maintainable, and up to modern industry standards.",
-    paragraph2:
-      "When I'm not debugging or architecting systems, you can find me immersing myself in video games, exploring new movies, or curating music playlists. I believe that maintaining a creative balance outside of coding keeps my problem-solving skills sharp.",
-  },
-  technicalSkills: {
-    languages: [
-      {
-        name: "Javascript",
-        icon: "javascript",
-      },
-      {
-        name: "Typescript",
-        icon: "typescript",
-      },
-      {
-        name: "Python",
-        icon: "python",
-      },
-      {
-        name: "PHP",
-        icon: "php",
-      },
-      {
-        name: "C++",
-        icon: "cplusplus",
-      },
-      {
-        name: "Java",
-        icon: "java",
-      },
-    ],
-    frontend: [
-      {
-        name: "React",
-        icon: "react",
-      },
-      {
-        name: "Next.js",
-        icon: "nextjs",
-      },
-      {
-        name: "Vite",
-        icon: "vitejs",
-      },
-      {
-        name: "Tailwind CSS",
-        icon: "tailwindcss",
-      },
-      {
-        name: "Electron",
-        icon: "electron",
-      },
-      {
-        name: "Bootstrap",
-        icon: "bootstrap",
-      },
-      {
-        name: "HTML5",
-        icon: "html5",
-      },
-      {
-        name: "CSS",
-        icon: "css3",
-      },
-    ],
-    backend: [
-      {
-        name: "Node.js",
-        icon: "nodejs",
-      },
-      {
-        name: "Express.js",
-        icon: "express",
-      },
-      {
-        name: "Laravel",
-        icon: "laravel",
-      },
-    ],
-    mobile: [
-      {
-        name: "React Native",
-        icon: "react",
-      },
-      {
-        name: "Flutter",
-        icon: "flutter",
-      },
-    ],
-    database: [
-      {
-        name: "PostgreSQL",
-        icon: "postgresql",
-      },
-      {
-        name: "MySQL",
-        icon: "mysql",
-      },
-      {
-        name: "MongoDB",
-        icon: "mongodb",
-      },
-      {
-        name: "SQLite",
-        icon: "sqlite",
-      },
-    ],
-    tools: [
-      {
-        name: "Git",
-        icon: "git",
-      },
-      {
-        name: "Figma",
-        icon: "figma",
-      },
-      {
-        name: "Postman",
-        icon: "postman",
-      },
-      {
-        name: "Github Actions",
-        icon: "githubactions",
-      },
-      {
-        name: "Docker",
-        icon: "docker",
-      },
-      {
-        name: "Google Cloud Platform",
-        icon: "googlecloud",
-      },
-      {
-        name: "Firebase",
-        icon: "firebase",
-      },
-    ],
-  },
-  projects: [
-    {
-      projectName: "Ghostly Gamers",
-      description: "A website to find games to play in various platforms.",
-      link: "https://ghostlygamers.vercel.app/",
-      img: { ghostlyGamersImg },
-    },
-    {
-      projectName: "Auto AIDER",
-      description:
-        "A smart car diagnostic app using OBD-II with auto repair shop locator.",
-      link: "https://github.com/GlensonAnsin/auto-aider-app/releases/tag/v1.0.0-beta.1",
-      img: { autoAiderImg },
-    },
-    {
-      projectName: "USTP GPA Calculator",
-      description:
-        "A website to calculate the GPA of the students of the USTP.",
-      link: "https://ustpgpacalculator.vercel.app/",
-      img: { ustpGPACalculatorImg },
-    },
-    {
-      projectName: "Lumina",
-      description:
-        "A production-grade Express.js starter kit crafted with TypeScript.",
-      link: "https://github.com/GlensonAnsin/lumina",
-      img: { luminaImg },
-    },
-    {
-      projectName: "YureiMe",
-      description: "Anime streaming platform.",
-      link: "https://yureime.vercel.app/",
-      img: {yureime},
-    },
-    {
-      projectName: "Villaria",
-      description: "A web and mobile application for home owners association. (WIP)",
-      link: "#",
-      img: {},
-    },
-    {
-      projectName: "Marque",
-      description: "A client approval hub and content engine for SMMs. (WIP)",
-      link: "#",
-      img: {},
-    },
-    {
-      projectName: "Autocast",
-      description: "An AI video auto-publisher in social media platforms. (WIP)",
-      link: "#",
-      img: {},
-    },
+  university: "University of Science and Technology of Southern Philippines",
+  email: "ansin.glenson01@gmail.com",
+  resume: "/Ansin_Glenson_CV.pdf",
+  github: "https://github.com/GlensonAnsin",
+  linkedin: "https://linkedin.com/in/glenson-ansin-8862752b3/",
+  facebook: "https://www.facebook.com/glenson.ansin",
+  about: [
+    "I build scalable web and mobile applications. For me, coding is about turning abstract ideas into tangible, user-friendly products. I also automate workflows with Python, such as sales reporting and web scraping.",
+    "I keep refining how I work so the applications I ship are robust, maintainable and up to current industry standards.",
+    "Away from the keyboard I play video games, explore new films and curate playlists. That balance keeps my problem solving sharp.",
   ],
 };
+
+export const skills = [
+  { group: "Languages", items: ["TypeScript", "JavaScript", "Python", "PHP", "Java", "C++"] },
+  { group: "Frontend", items: ["React", "Next.js", "Vite", "Tailwind CSS", "Electron", "Bootstrap", "HTML5", "CSS"] },
+  { group: "Backend", items: ["Node.js", "Express.js", "Laravel"] },
+  { group: "Mobile", items: ["React Native", "Flutter"] },
+  { group: "Databases", items: ["PostgreSQL", "MySQL", "MongoDB", "SQLite"] },
+  { group: "Tools and cloud", items: ["Git", "GitHub Actions", "Docker", "Google Cloud", "Firebase", "Figma", "Postman"] },
+];
+
+export interface Project {
+  name: string;
+  kind: string;
+  description: string;
+  link: string;
+  linkLabel: string;
+  image: string;
+  width: number;
+  height: number;
+  /* backdrop colour taken from the product's own interface */
+  stage: string;
+}
+
+export const projects: Project[] = [
+  {
+    name: "Auto AIDER",
+    kind: "Mobile app",
+    description: "A smart car diagnostic app that reads OBD-II data and helps drivers locate auto repair shops.",
+    link: "https://github.com/GlensonAnsin/auto-aider-app/releases/tag/v1.0.0-beta.1",
+    linkLabel: "Get the beta release",
+    image: autoAider,
+    width: 972,
+    height: 720,
+    stage: "#0b1157",
+  },
+  {
+    name: "YureiMe",
+    kind: "Web app",
+    description: "An anime streaming platform.",
+    link: "https://yureime.vercel.app/",
+    linkLabel: "Visit the site",
+    image: yureime,
+    width: 1600,
+    height: 765,
+    stage: "#4b3a8f",
+  },
+  {
+    name: "Ghostly Gamers",
+    kind: "Website",
+    description: "A website for finding games to play across various platforms.",
+    link: "https://ghostlygamers.vercel.app/",
+    linkLabel: "Visit the site",
+    image: ghostlyGamers,
+    width: 1600,
+    height: 799,
+    stage: "#3f6b12",
+  },
+  {
+    name: "USTP GPA Calculator",
+    kind: "Website",
+    description: "A calculator that lets students of USTP work out their GPA by course.",
+    link: "https://ustpgpacalculator.vercel.app/",
+    linkLabel: "Visit the site",
+    image: gpaCalculator,
+    width: 1600,
+    height: 800,
+    stage: "#f6b93b",
+  },
+  {
+    name: "Lumina",
+    kind: "Developer tool",
+    description: "A production-grade Express.js starter kit written in TypeScript.",
+    link: "https://github.com/GlensonAnsin/lumina",
+    linkLabel: "View the code",
+    image: lumina,
+    width: 1600,
+    height: 794,
+    stage: "#4f46e5",
+  },
+];
+
+export const inProgress = [
+  { name: "Villaria", description: "A web and mobile application for homeowners associations." },
+  { name: "Marque", description: "A client approval hub and content engine for social media managers." },
+  { name: "Autocast", description: "An AI video auto-publisher for social media platforms." },
+];
