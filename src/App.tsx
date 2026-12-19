@@ -12,6 +12,7 @@ import {
   GraduationCap,
   Globe,
   Smartphone,
+  Monitor,
   Workflow,
 } from 'lucide-react';
 
@@ -68,6 +69,11 @@ const services = [
     icon: Smartphone,
     title: 'Mobile apps',
     body: 'Cross-platform apps in Flutter and React Native, from OBD-II car diagnostics to community management.',
+  },
+  {
+    icon: Monitor,
+    title: 'Desktop apps',
+    body: 'Windows tools built with Electron and Rust, like Stillwave for noise cancellation and Diskuick for SSD upkeep.',
   },
   {
     icon: Workflow,
@@ -404,9 +410,9 @@ function App() {
         <div className="mx-auto max-w-5xl">
           <SectionHeader
             eyebrow="What I do"
-            title="Three ways I can help your team ship."
+            title="Four ways I can help your team ship."
           />
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {services.map(({ icon: Icon, title, body }, i) => (
               <ScrollReveal key={title} delay={0.08 * i}>
                 <div className="group h-full rounded-2xl border border-border bg-surface/80 p-6 backdrop-blur transition-colors duration-300 hover:border-border-strong">
