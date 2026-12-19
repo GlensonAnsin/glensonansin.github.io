@@ -187,9 +187,8 @@ function App() {
     { key: 'languages', title: 'Languages', items: personalInfo.technicalSkills.languages },
     { key: 'frontend', title: 'Frontend', items: personalInfo.technicalSkills.frontend },
     { key: 'backend', title: 'Backend', items: personalInfo.technicalSkills.backend },
-    { key: 'mobile', title: 'Mobile', items: personalInfo.technicalSkills.mobile },
+    { key: 'mobile', title: 'Mobile & desktop', items: personalInfo.technicalSkills.mobile },
     { key: 'database', title: 'Databases', items: personalInfo.technicalSkills.database },
-    { key: 'tools', title: 'Tools & cloud', items: personalInfo.technicalSkills.tools },
   ];
 
   const techCount = skillCategories.reduce((n, c) => n + c.items.length, 0);

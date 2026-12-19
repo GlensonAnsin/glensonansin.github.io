@@ -32,136 +32,33 @@ export const personalInfo = {
   },
   technicalSkills: {
     languages: [
-      {
-        name: "Javascript",
-        icon: "javascript",
-      },
-      {
-        name: "Typescript",
-        icon: "typescript",
-      },
-      {
-        name: "Python",
-        icon: "python",
-      },
-      {
-        name: "PHP",
-        icon: "php",
-      },
-      {
-        name: "C++",
-        icon: "cplusplus",
-      },
-      {
-        name: "Java",
-        icon: "java",
-      },
+      { name: "TypeScript", icon: "typescript" },
+      { name: "JavaScript", icon: "javascript" },
+      { name: "PHP", icon: "php" },
+      { name: "Python", icon: "python" },
+      { name: "Rust", icon: "rust" },
     ],
     frontend: [
-      {
-        name: "React",
-        icon: "react",
-      },
-      {
-        name: "Next.js",
-        icon: "nextjs",
-      },
-      {
-        name: "Vite",
-        icon: "vitejs",
-      },
-      {
-        name: "Tailwind CSS",
-        icon: "tailwindcss",
-      },
-      {
-        name: "Electron",
-        icon: "electron",
-      },
-      {
-        name: "Bootstrap",
-        icon: "bootstrap",
-      },
-      {
-        name: "HTML5",
-        icon: "html5",
-      },
-      {
-        name: "CSS",
-        icon: "css3",
-      },
+      { name: "React", icon: "react" },
+      { name: "Next.js", icon: "nextjs" },
+      { name: "Tailwind CSS", icon: "tailwindcss" },
+      { name: "Vite", icon: "vitejs" },
+      { name: "Inertia.js", icon: "inertiajs" },
     ],
     backend: [
-      {
-        name: "Node.js",
-        icon: "nodejs",
-      },
-      {
-        name: "Express.js",
-        icon: "express",
-      },
-      {
-        name: "Laravel",
-        icon: "laravel",
-      },
+      { name: "Node.js", icon: "nodejs" },
+      { name: "Express", icon: "express" },
+      { name: "Laravel", icon: "laravel" },
     ],
     mobile: [
-      {
-        name: "React Native",
-        icon: "react",
-      },
-      {
-        name: "Flutter",
-        icon: "flutter",
-      },
+      { name: "React Native", icon: "react" },
+      { name: "Expo", icon: "expo" },
+      { name: "Flutter", icon: "flutter" },
+      { name: "Electron", icon: "electron" },
     ],
     database: [
-      {
-        name: "PostgreSQL",
-        icon: "postgresql",
-      },
-      {
-        name: "MySQL",
-        icon: "mysql",
-      },
-      {
-        name: "MongoDB",
-        icon: "mongodb",
-      },
-      {
-        name: "SQLite",
-        icon: "sqlite",
-      },
-    ],
-    tools: [
-      {
-        name: "Git",
-        icon: "git",
-      },
-      {
-        name: "Figma",
-        icon: "figma",
-      },
-      {
-        name: "Postman",
-        icon: "postman",
-      },
-      {
-        name: "Github Actions",
-        icon: "githubactions",
-      },
-      {
-        name: "Docker",
-        icon: "docker",
-      },
-      {
-        name: "Google Cloud Platform",
-        icon: "googlecloud",
-      },
-      {
-        name: "Firebase",
-        icon: "firebase",
-      },
+      { name: "PostgreSQL", icon: "postgresql" },
+      { name: "MySQL", icon: "mysql" },
     ],
   },
   projects: [
