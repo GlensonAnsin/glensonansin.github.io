@@ -72,7 +72,7 @@ const services = [
   {
     icon: Workflow,
     title: 'Automation',
-    body: 'Python scripts that take over repetitive work like sales reporting and web scraping, so your team does not have to.',
+    body: 'Custom scripts and tools that take over repetitive work like sales reporting and web scraping, so your team does not have to.',
   },
 ];
 
@@ -264,7 +264,7 @@ function App() {
               className="mt-6 max-w-xl text-base leading-relaxed text-fg-muted sm:text-lg"
             >
               I&apos;m Glenson, a full-stack developer in Cagayan de Oro. I take ideas from rough sketch to shipped
-              product, and automate the repetitive work around it with Python.
+              product, and automate the repetitive work around it.
             </motion.p>
 
             <motion.div
@@ -304,7 +304,7 @@ function App() {
               transition={{ duration: 0.8, delay: 0.7 }}
               className="mt-12 font-mono text-xs leading-relaxed text-fg-subtle"
             >
-              React · Node.js · TypeScript · Laravel · Flutter · Python
+              React · Node.js · TypeScript · Laravel · Flutter
             </motion.p>
           </div>
 
