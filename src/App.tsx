@@ -434,7 +434,7 @@ function App() {
           <SectionHeader
             eyebrow="Selected work"
             title="Things I've built and shipped."
-            description="Live products, downloadable apps and open source tools. Screenshots for the newer projects are on their way."
+            description="Live products, downloadable apps and open source tools."
           />
 
           <div
