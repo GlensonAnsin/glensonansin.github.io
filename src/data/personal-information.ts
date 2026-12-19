@@ -1,10 +1,5 @@
 import ghostAvatar from "../assets/images/ghost-avatar.png";
 import formalPic from "../assets/images/formal-pic.jpg";
-import ghostlyGamersImg from "../assets/images/ghostly-gamers.png";
-import autoAiderImg from "../assets/images/auto-aider.png";
-import ustpGPACalculatorImg from "../assets/images/ustp-gpa-calculator.png";
-import luminaImg from "../assets/images/lumina.png";
-import yureime from "../assets/images/yureime.png";
 
 export type ProjectCategory = "Web" | "Mobile" | "Desktop" | "Games" | "Tooling";
 export type ProjectStatus = "Live" | "Beta" | "Open source" | "Download" | "In development";
@@ -69,7 +64,6 @@ export const personalInfo = {
       status: "Live",
       tags: [],
       link: "https://ghostlygamers.vercel.app/",
-      image: ghostlyGamersImg,
     },
     {
       projectName: "Auto AIDER",
@@ -79,7 +73,6 @@ export const personalInfo = {
       status: "Beta",
       tags: ["OBD-II"],
       link: "https://github.com/GlensonAnsin/auto-aider-app/releases/tag/v1.0.0-beta.1",
-      image: autoAiderImg,
     },
     {
       projectName: "USTP GPA Calculator",
@@ -89,7 +82,6 @@ export const personalInfo = {
       status: "Live",
       tags: ["TypeScript"],
       link: "https://ustpgpacalculator.vercel.app/",
-      image: ustpGPACalculatorImg,
     },
     {
       projectName: "YureiMe",
@@ -98,7 +90,6 @@ export const personalInfo = {
       status: "Live",
       tags: ["TypeScript"],
       link: "https://yureime.vercel.app/",
-      image: yureime,
     },
     {
       projectName: "Lumina",
@@ -108,7 +99,6 @@ export const personalInfo = {
       status: "Open source",
       tags: ["TypeScript", "Express", "React", "Vite", "Inertia.js"],
       link: "https://github.com/GlensonAnsin/lumina",
-      image: luminaImg,
     },
     {
       projectName: "Orca Sync",
