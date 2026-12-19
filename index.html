@@ -2,26 +2,31 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='6' fill='%23080a11'/%3E%3Cpath d='M9 8L5 12L9 16' stroke='%23b4c0ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M15 8L19 12L15 16' stroke='%23c6adff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="light dark" />
-    <title>Glenson Ansin, Full-Stack Developer</title>
-    <meta name="description" content="Full-stack developer in Cagayan de Oro, Philippines, building web and mobile applications." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://glensonansin.github.io/" />
-    <meta property="og:title" content="Glenson Ansin, Full-Stack Developer" />
-    <meta property="og:description" content="Web and mobile applications, plus Python automation." />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232b3fd6'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='16' font-weight='700' text-anchor='middle' fill='white'%3EGA%3C/text%3E%3C/svg%3E" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap" />
+    <meta name="theme-color" content="#080a11" />
+    <meta
+      name="description"
+      content="Glenson Ansin — Full-Stack Developer specializing in web and mobile applications, building scalable, maintainable software."
+    />
+    <title>Glenson Ansin — Full-Stack Developer</title>
+    <link rel="stylesheet" href="/globals.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
     <script>
       (function () {
-        var theme;
-        try { theme = localStorage.getItem('theme'); } catch (e) {}
-        if (theme !== 'light' && theme !== 'dark') {
-          theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        try {
+          var stored = localStorage.getItem('theme');
+          var theme = stored === 'light' || stored === 'dark'
+            ? stored
+            : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
         }
-        document.documentElement.setAttribute('data-theme', theme);
       })();
     </script>
   </head>
